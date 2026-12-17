@@ -30,6 +30,7 @@ If they catch you, you fall out of your own body and watch it hit the floor. You
 ## Controls
 
 - **Move:** push and swing with your arms
+- **Turn:** push the right stick left or right
 - **Room computer:** press the keys with your hands, type a code, press ENTER
 
 ## Good to know
