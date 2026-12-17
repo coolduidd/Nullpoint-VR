@@ -4,13 +4,15 @@
 
 **A VR horror game for Meta Quest where you move with your arms, gorilla style.**
 
-## [⬇ Download Nullpoint.apk (v0.4)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
+## [⬇ Download Nullpoint.apk (v0.5)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
 
-**Newest version: v0.4**, December 17, 2026
+**Newest version: v0.5**, December 17, 2026
 
-- **The Worm** is here. Push the left red button in the lobby to visit him.
-- **Sandbox mode:** now YOU are the monster. You're giant, and the people run away from you.
-- The room computer looks like a real old computer now.
+- **Your fingers bend.** Top trigger, grip and A/B/X/Y each bend a different finger.
+- **There's a mirror** in the lobby, so you can see yourself.
+- Your body turns and leans with your head.
+
+New in v0.4: the Worm, the giant sandbox, and a computer that looks like a real old one.
 
 ## The Worm
 
@@ -28,7 +30,7 @@ Push the right red button in the lobby. You're a giant on a big white floor, and
 |---|---|
 | ![The lobby](images/screenshot_room.png) | ![The worm](images/screenshot_worm.png) |
 | ![The computer](images/screenshot_computer.png) | ![Sandbox mode](images/screenshot_sandbox.png) |
-| ![After he gets you](images/screenshot_death.png) | ![The little guy](images/screenshot_littleguy.png) |
+| ![The mirror](images/screenshot_mirror.png) | ![The little guy](images/screenshot_littleguy.png) |
 
 ## How to install (Quest 2, 3, 3S, Pro)
 
@@ -42,6 +44,7 @@ Push the right red button in the lobby. You're a giant on a big white floor, and
 
 - **Move:** push and swing with your arms
 - **Turn:** push the right stick left or right
+- **Fingers:** top trigger = pointing finger, grip = the other finger, A/B/X/Y = thumb
 - **Red buttons:** push them down with your hand to go somewhere else
 - **Room computer:** press the keys with your hands, type a code, press ENTER
 - **Sandbox, punch:** swing your fist into somebody's stomach
