@@ -14,10 +14,17 @@ You're stuck in a room with two things that want you dead.
 
 If they catch you, you fall out of your own body and watch it hit the floor. Your heart keeps beating for a few seconds. Then you're back, and they're still hunting.
 
+**THE LITTLE GUY** waddles around and looks up at you. He's friendly. Probably.
+
+## Sandbox mode
+
+Push the red button next to the computer to go to a big white floor full of people who just stand there. No monsters, and you can't die. Punch them in the stomach or throw them around. Push the red button there to go back.
+
 | | |
 |---|---|
 | ![The room](images/screenshot_room.png) | ![After they catch you](images/screenshot_death.png) |
 | ![The baby doll](images/screenshot_doll.png) | ![The lurker](images/screenshot_lurker.png) |
+| ![Sandbox mode](images/screenshot_sandbox.png) | ![The little guy](images/screenshot_littleguy.png) |
 
 ## How to install (Quest 2, 3, 3S, Pro)
 
@@ -32,6 +39,8 @@ If they catch you, you fall out of your own body and watch it hit the floor. You
 - **Move:** push and swing with your arms
 - **Turn:** push the right stick left or right
 - **Room computer:** press the keys with your hands, type a code, press ENTER
+- **Sandbox, punch:** swing your fist into somebody's stomach
+- **Sandbox, throw:** hold grip to grab somebody, then swing and let go
 
 ## Good to know
 
