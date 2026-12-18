@@ -4,16 +4,15 @@
 
 **A VR horror game for Meta Quest where you move with your arms, gorilla style.**
 
-## [⬇ Download Nullpoint.apk (v0.7)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
+## [⬇ Download Nullpoint.apk (v0.8)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
 
-**Newest version: v0.7**, December 17, 2026
+**Newest version: v0.8**, December 18, 2026
 
-- **Hats!** Touch one on the hat stand by the mirror to wear it: top hat, cowboy hat, beanie or party hat.
-- **Moderators** get a gold [MOD] name and a crown, and can kick players.
-- **Sandbox:** people rip **down the middle** and their guts spill out. The **rib cage and heart** are back, and they run with springy physics.
-- The Little Guy is the same for everyone in a room, and an arrow shows you the way to the computer.
+- **Easier gorilla movement:** smaller swings launch you, and jumps go further.
+- **Your fingers move:** trigger bends your pointer finger, grip curls the others, and A/B/X/Y fold your thumb.
+- **New loading animation:** tiny 0s and 1s build your player model, then it bursts apart in slow motion.
 
-New in v0.6: the new player model, names above heads, public rooms and the loading room.
+New in v0.7: hats, moderators, and in the sandbox people rip down the middle with the rib cage and heart showing.
 
 ## The Worm
 
@@ -31,9 +30,10 @@ Push the right red button in the lobby. You're a giant on a big white floor, and
 |---|---|
 | ![Hats](images/screenshot_hats.png) | ![The hat stand](images/screenshot_hatstand.png) |
 | ![Sandbox: ripped down the middle](images/screenshot_sandbox.png) | ![Sandbox: ribs and heart](images/screenshot_rip.png) |
-| ![Another player in the lobby, with their name](images/screenshot_room.png) | ![The loading room](images/screenshot_loading.png) |
+| ![Another player in the lobby, with their name](images/screenshot_room.png) | ![The loading room: your model bursts into 0s and 1s](images/screenshot_loading.png) |
 | ![The worm](images/screenshot_worm.png) | ![The mirror](images/screenshot_mirror.png) |
 | ![The computer](images/screenshot_computer.png) | ![The little guy](images/screenshot_littleguy.png) |
+| ![Loading: 0s and 1s build your model](images/screenshot_digits.png) | ![Your fingers bend with the buttons](images/screenshot_fingers.png) |
 
 ## How to install (Quest 2, 3, 3S, Pro)
 
@@ -47,6 +47,7 @@ Push the right red button in the lobby. You're a giant on a big white floor, and
 
 - **Move:** push and swing with your arms
 - **Turn:** push the right stick left or right
+- **Fingers:** trigger bends your pointer finger, grip curls your other fingers, A/B/X/Y fold your thumb down
 - **Hats:** touch a hat on the stand by the mirror to wear it, touch it again to take it off
 - **Red buttons:** push them down with your hand to go somewhere else
 - **Room computer:** press the keys with your hands. Type a code and press ENTER for a private room, or type a name and press NAME
