@@ -4,25 +4,29 @@
 
 **A VR horror game for Meta Quest where you move with your arms, gorilla style.**
 
-## [⬇ Download Nullpoint.apk (v0.8)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
+## [⬇ Download Nullpoint.apk (v0.9)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
 
-**Newest version: v0.8**, December 18, 2026
+**Newest version: v0.9**, December 18, 2026
 
-- **Easier gorilla movement:** smaller swings launch you, and jumps go further.
-- **Your fingers move:** trigger bends your pointer finger, grip curls the others, and A/B/X/Y fold your thumb.
-- **New loading animation:** tiny 0s and 1s build your player model, then it bursts apart in slow motion.
+- **The Big Map:** 13 rooms joined by hallways. It's the same map for everyone, it's multiplayer, and the worm lives in it.
+- **Be the monster:** worm head, super long arms. Grab real players and rip their arms and heads off, or rip them in half.
+- **Real fingers** with knuckles, and **movement that isn't sticky** anymore.
 
-New in v0.7: hats, moderators, and in the sandbox people rip down the middle with the rib cage and heart showing.
+New in v0.8: moving fingers and the 0-and-1 loading animation. New in v0.7: hats and moderators.
 
 ## The Worm
 
 He's fat, black and slimy, and he wiggles across the floor. He hears your hands when you slap them down. If he gets to you, he rears up, opens his whole mouth and goes for your stomach. Then you get to watch what's left.
 
-He lives in the worm room for now, until the real map is finished. The lobby is always safe.
+He lives in the **Big Map**: push the BIG MAP button in the lobby. The lobby is always safe.
+
+## Monster mode
+
+In the Big Map, push the **BE THE MONSTER** button next to where you start. You turn into a black, slimy creature with the worm's head and super long arms (you reach further, so you're faster too). Grab another player's arm or head with grip and yank to rip it off, or grab both sides of their body and pull them apart to rip them in half. Everybody sees it. Losing your head or getting ripped in half kills you, and you come back at the start a few seconds later. Push the button again to stop being the monster.
 
 ## Sandbox mode
 
-Push the right red button in the lobby. You're a giant on a big white floor, and everybody runs when you come close. Punch them in the stomach and it opens up: you can see the ribs and the heart beating. Grab them and throw them. Grab both arms (or both sides of the body) and pull, and they rip down the middle with their guts spilling out. Pull the head, or yank an arm hard, and it comes off. A hard punch anywhere else just knocks them over. Nothing can hurt you here. Push the red button there to go back.
+Push the right red button in the lobby. You're a giant on a big white floor, and everybody runs when you come close. Punch them in the stomach and it opens up: you can see the ribs and the heart beating. Grab them and throw them. Grab both arms (or both sides of the body) and pull them apart sideways, and they rip down the middle with their guts spilling out. Pull the head, or yank an arm hard, and it comes off. A hard punch anywhere else just knocks them over. Nothing can hurt you here. Push the red button there to go back.
 
 **The Little Guy** waddles around and looks up at you. He's friendly. Probably.
 
@@ -33,6 +37,7 @@ Push the right red button in the lobby. You're a giant on a big white floor, and
 | ![Another player in the lobby, with their name](images/screenshot_room.png) | ![The loading room: your model bursts into 0s and 1s](images/screenshot_loading.png) |
 | ![The worm](images/screenshot_worm.png) | ![The mirror](images/screenshot_mirror.png) |
 | ![The computer](images/screenshot_computer.png) | ![The little guy](images/screenshot_littleguy.png) |
+| ![Be the monster](images/screenshot_monster.png) | ![The Big Map](images/screenshot_bigmap.png) |
 | ![Loading: 0s and 1s build your model](images/screenshot_digits.png) | ![Your fingers bend with the buttons](images/screenshot_fingers.png) |
 
 ## How to install (Quest 2, 3, 3S, Pro)
@@ -47,6 +52,7 @@ Push the right red button in the lobby. You're a giant on a big white floor, and
 
 - **Move:** push and swing with your arms
 - **Turn:** push the right stick left or right
+- **Be the monster (Big Map):** push BE THE MONSTER, then grab an arm or head and yank, or grab both sides of a body and pull apart
 - **Fingers:** trigger bends your pointer finger, grip curls your other fingers, A/B/X/Y fold your thumb down
 - **Hats:** touch a hat on the stand by the mirror to wear it, touch it again to take it off
 - **Red buttons:** push them down with your hand to go somewhere else
