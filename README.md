@@ -4,26 +4,30 @@
 
 **A VR horror game for Meta Quest where you move with your arms, gorilla style.**
 
-## [⬇ Download Nullpoint.apk (v0.11)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
+## [⬇ Download Nullpoint.apk (v0.12)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
 
-**Newest version: v0.11**, December 18, 2026
+**Newest version: v0.12**, December 18, 2026
 
-- **Movement isn't sticky anymore:** your real floor is now always the game floor (your hands used to end up inside it). Crouch down to be a gorilla.
-- **The big map is part of the lobby now:** walk through the new door past the mirror. No button needed.
-- **Realistic props:** wooden crates and pallets, cardboard boxes, rusty metal drums and shelves.
-- **Your glove is back** and bends smoothly.
+- **Much smoother:** the game was lagging (that's what made movement feel sticky). The mirror and the big map now draw far less.
+- **Caves and mining:** rock caves at the far end of the big map. Punch ore with your fists for XP: coal, iron, gold, glowing crystal and ruby.
+- **Levels and rank badges:** your level shows on your wrist and next to your name, and your chest badge changes color: Bronze, Silver, Gold, Emerald, Diamond, Obsidian.
+- **New monsters to unlock** in the **Monster Den**, the room in the middle of the map.
 
-New in v0.9: monster mode. New in v0.8: the 0-and-1 loading animation. New in v0.7: hats and moderators.
+New in v0.10-0.11: the big map joined to the lobby, realistic props, your glove back. New in v0.9: monster mode.
 
 ## The Worm
 
 He's fat, black and slimy, and he wiggles across the floor. He hears your hands when you slap them down. If he gets to you, he rears up, opens his whole mouth and goes for your stomach. Then you get to watch what's left.
 
-He lives deep in the **big map**: walk through the door past the mirror in the lobby. The lobby is always safe: he can't come in.
+He roams the whole **big map**: walk through the door past the mirror in the lobby. He can't go into the lobby or the caves.
+
+## Caves, mining and levels
+
+At the far end of the big map, a hallway leads into dark rock caves lit by mine lanterns. Punch ore in the walls with your fists until it breaks: coal and iron near the entrance, gold further in, and glowing crystal and ruby deep down. Every ore gives XP, and it grows back after a while. Level up to rank up your badge (Bronze, Silver, Gold, Emerald, Diamond, Obsidian) and to unlock new monsters. Your level is on your left wrist and next to your name.
 
 ## Monster mode
 
-Walk through the door past the mirror and push the **BE THE MONSTER** button just inside. You turn into a black, slimy creature with the worm's head and super long arms (you reach further, so you're faster too). Grab another player's arm or head with grip and yank to rip it off, or grab both sides of their body and pull them apart to rip them in half. Everybody sees it. Losing your head or getting ripped in half kills you, and you come back in the lobby a few seconds later. Push the button again to stop being the monster.
+Go to the **Monster Den** (the room in the middle of the big map) and push the red button to become a monster. Push it again to switch to another monster you've unlocked (Worm Beast, Pale Crawler at level 5, Magma Fiend at 10, Void Stalker at 15), and again to stop. You turn into a black, slimy creature with the worm's head and super long arms (you reach further, so you're faster too). Grab another player's arm or head with grip and yank to rip it off, or grab both sides of their body and pull them apart to rip them in half. Everybody sees it. Losing your head or getting ripped in half kills you, and you come back in the lobby a few seconds later. Push the button again to stop being the monster.
 
 ## Sandbox mode
 
@@ -40,6 +44,7 @@ Push the right red button in the lobby. You're a giant on a big white floor, and
 | ![The computer](images/screenshot_computer.png) | ![The little guy](images/screenshot_littleguy.png) |
 | ![Be the monster](images/screenshot_monster.png) | ![The big map: crates on pallets](images/screenshot_bigmap.png) |
 | ![The door from the lobby into the big map](images/screenshot_door.png) | ![Shelves and rusty drums](images/screenshot_props.png) |
+| ![The caves](images/screenshot_caves.png) | ![Ore to mine](images/screenshot_ore.png) |
 | ![Loading: 0s and 1s build your model](images/screenshot_digits.png) | ![Your fingers bend with the buttons](images/screenshot_fingers.png) |
 
 ## How to install (Quest 2, 3, 3S, Pro)
@@ -54,7 +59,8 @@ Push the right red button in the lobby. You're a giant on a big white floor, and
 
 - **Move:** push and swing with your arms
 - **Turn:** push the right stick left or right
-- **Be the monster:** push BE THE MONSTER (just through the door past the mirror), then grab an arm or head and yank, or grab both sides of a body and pull apart
+- **Mining:** punch ore in the cave walls with your fists
+- **Be a monster:** push the red button in the Monster Den (middle of the big map), then grab an arm or head and yank, or grab both sides of a body and pull apart
 - **Fingers:** trigger bends your pointer finger, grip curls your other fingers, A/B/X/Y fold your thumb down
 - **Hats:** touch a hat on the stand by the mirror to wear it, touch it again to take it off
 - **Red buttons:** push them down with your hand to go somewhere else
