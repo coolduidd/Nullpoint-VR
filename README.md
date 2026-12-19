@@ -4,13 +4,14 @@
 
 **A VR horror game for Meta Quest where you move with your arms, gorilla style.**
 
-## [⬇ Download Nullpoint.apk (v0.10)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
+## [⬇ Download Nullpoint.apk (v0.11)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
 
-**Newest version: v0.10**, December 18, 2026
+**Newest version: v0.11**, December 18, 2026
 
+- **Movement isn't sticky anymore:** your real floor is now always the game floor (your hands used to end up inside it). Crouch down to be a gorilla.
 - **The big map is part of the lobby now:** walk through the new door past the mirror. No button needed.
 - **Realistic props:** wooden crates and pallets, cardboard boxes, rusty metal drums and shelves.
-- **Your glove is back** and bends smoothly, and **your hands don't stick to the floor** anymore.
+- **Your glove is back** and bends smoothly.
 
 New in v0.9: monster mode. New in v0.8: the 0-and-1 loading animation. New in v0.7: hats and moderators.
 
