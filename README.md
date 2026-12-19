@@ -4,14 +4,17 @@
 
 **A VR horror game for Meta Quest where you move with your arms, gorilla style.**
 
-## [⬇ Download Nullpoint.apk (v0.12)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
+## [⬇ Download Nullpoint.apk (v0.13)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
 
-**Newest version: v0.12**, December 18, 2026
+**Newest version: v0.13**, December 18, 2026
 
+- **Easier movement:** longer reach and stronger jumps.
+- **A watch on your wrist** with your level; look at it to see your rank and XP.
+- **New loading screen:** a pixel guy made of 0s and 1s, and a PLAY button you point at.
 - **Much smoother:** the game was lagging (that's what made movement feel sticky). The mirror and the big map now draw far less.
 - **Caves and mining:** rock caves at the far end of the big map. Punch ore with your fists for XP: coal, iron, gold, glowing crystal and ruby.
 - **Levels and rank badges:** your level shows on your wrist and next to your name, and your chest badge changes color: Bronze, Silver, Gold, Emerald, Diamond, Obsidian.
-- **New monsters to unlock** in the **Monster Den**, the room in the middle of the map.
+- **New monsters to unlock** with the monster button in the lobby.
 
 New in v0.10-0.11: the big map joined to the lobby, realistic props, your glove back. New in v0.9: monster mode.
 
@@ -27,7 +30,7 @@ At the far end of the big map, a hallway leads into dark rock caves lit by mine 
 
 ## Monster mode
 
-Go to the **Monster Den** (the room in the middle of the big map) and push the red button to become a monster. Push it again to switch to another monster you've unlocked (Worm Beast, Pale Crawler at level 5, Magma Fiend at 10, Void Stalker at 15), and again to stop. You turn into a black, slimy creature with the worm's head and super long arms (you reach further, so you're faster too). Grab another player's arm or head with grip and yank to rip it off, or grab both sides of their body and pull them apart to rip them in half. Everybody sees it. Losing your head or getting ripped in half kills you, and you come back in the lobby a few seconds later. Push the button again to stop being the monster.
+Push the **BE THE MONSTER** red button in the lobby to become a monster. Push it again to switch to another monster you've unlocked (Worm Beast, Pale Crawler at level 5, Magma Fiend at 10, Void Stalker at 15), and again to stop. You turn into a black, slimy creature with the worm's head and super long arms (you reach further, so you're faster too). Grab another player's arm or head with grip and yank to rip it off, or grab both sides of their body and pull them apart to rip them in half. Everybody sees it. Losing your head or getting ripped in half kills you, and you come back in the lobby a few seconds later. Push the button again to stop being the monster.
 
 ## Sandbox mode
 
@@ -60,7 +63,8 @@ Push the right red button in the lobby. You're a giant on a big white floor, and
 - **Move:** push and swing with your arms
 - **Turn:** push the right stick left or right
 - **Mining:** punch ore in the cave walls with your fists
-- **Be a monster:** push the red button in the Monster Den (middle of the big map), then grab an arm or head and yank, or grab both sides of a body and pull apart
+- **Be a monster:** push the BE THE MONSTER button in the lobby
+- **Loading screen:** point the green beam at PLAY and pull the trigger, then grab an arm or head and yank, or grab both sides of a body and pull apart
 - **Fingers:** trigger bends your pointer finger, grip curls your other fingers, A/B/X/Y fold your thumb down
 - **Hats:** touch a hat on the stand by the mirror to wear it, touch it again to take it off
 - **Red buttons:** push them down with your hand to go somewhere else
