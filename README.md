@@ -4,10 +4,13 @@
 
 **A VR horror game for Meta Quest where you move with your arms, gorilla style.**
 
-## [⬇ Download Nullpoint.apk (v0.13)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
+## [⬇ Download Nullpoint.apk (v0.14)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
 
-**Newest version: v0.13**, December 18, 2026
+**Newest version: v0.14**, December 19, 2026
 
+- **No more sinking:** you stand at your real height, so your hands don't get stuck in the floor.
+- **Monster weapons:** hammer, chainsaw and claws, each with its own ability.
+- **Mine with a pickaxe** from the rack at the cave entrance; the mine has wooden supports now.
 - **Easier movement:** longer reach and stronger jumps.
 - **A watch on your wrist** with your level; look at it to see your rank and XP.
 - **New loading screen:** a pixel guy made of 0s and 1s, and a PLAY button you point at.
@@ -26,11 +29,11 @@ He roams the whole **big map**: walk through the door past the mirror in the lob
 
 ## Caves, mining and levels
 
-At the far end of the big map, a hallway leads into dark rock caves lit by mine lanterns. Punch ore in the walls with your fists until it breaks: coal and iron near the entrance, gold further in, and glowing crystal and ruby deep down. Every ore gives XP, and it grows back after a while. Level up to rank up your badge (Bronze, Silver, Gold, Emerald, Diamond, Obsidian) and to unlock new monsters. Your level is on your left wrist and next to your name.
+At the far end of the big map, a hallway leads into dark rock caves lit by mine lanterns. Grab a pickaxe from the rack at the entrance, then hit ore in the walls with it until it breaks: coal and iron near the entrance, gold further in, and glowing crystal and ruby deep down. Every ore gives XP, and it grows back after a while. Level up to rank up your badge (Bronze, Silver, Gold, Emerald, Diamond, Obsidian) and to unlock new monsters. Your level is on your left wrist and next to your name.
 
 ## Monster mode
 
-Push the **BE THE MONSTER** red button in the lobby to become a monster. Push it again to switch to another monster you've unlocked (Worm Beast, Pale Crawler at level 5, Magma Fiend at 10, Void Stalker at 15), and again to stop. You turn into a black, slimy creature with the worm's head and super long arms (you reach further, so you're faster too). Grab another player's arm or head with grip and yank to rip it off, or grab both sides of their body and pull them apart to rip them in half. Everybody sees it. Losing your head or getting ripped in half kills you, and you come back in the lobby a few seconds later. Push the button again to stop being the monster.
+Push the **BE THE MONSTER** red button in the lobby to become a monster. Push it again to switch to another monster you've unlocked (Worm Beast; Pale Crawler with a hammer at level 5; Magma Fiend with a chainsaw at 10; Void Stalker with claws at 15), and again to stop. You turn into a black, slimy creature with the worm's head and super long arms (you reach further, so you're faster too). Grab another player's arm or head with grip and yank to rip it off, or grab both sides of their body and pull them apart to rip them in half. Everybody sees it. Losing your head or getting ripped in half kills you, and you come back in the lobby a few seconds later. Push the button again to stop being the monster.
 
 ## Sandbox mode
 
@@ -62,7 +65,7 @@ Push the right red button in the lobby. You're a giant on a big white floor, and
 
 - **Move:** push and swing with your arms
 - **Turn:** push the right stick left or right
-- **Mining:** punch ore in the cave walls with your fists
+- **Mining:** grab a pickaxe from the rack at the cave entrance (grip), then swing it at ore
 - **Be a monster:** push the BE THE MONSTER button in the lobby
 - **Loading screen:** point the green beam at PLAY and pull the trigger, then grab an arm or head and yank, or grab both sides of a body and pull apart
 - **Fingers:** trigger bends your pointer finger, grip curls your other fingers, A/B/X/Y fold your thumb down
