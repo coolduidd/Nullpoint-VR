@@ -4,25 +4,25 @@
 
 **A VR horror game for Meta Quest where you move with your arms, gorilla style.**
 
-## [⬇ Download Nullpoint.apk (v0.9)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
+## [⬇ Download Nullpoint.apk (v0.10)](https://github.com/coolduidd/Nullpoint-VR/releases/latest/download/Nullpoint.apk)
 
-**Newest version: v0.9**, December 18, 2026
+**Newest version: v0.10**, December 18, 2026
 
-- **The Big Map:** 13 rooms joined by hallways. It's the same map for everyone, it's multiplayer, and the worm lives in it.
-- **Be the monster:** worm head, super long arms. Grab real players and rip their arms and heads off, or rip them in half.
-- **Real fingers** with knuckles, and **movement that isn't sticky** anymore.
+- **The big map is part of the lobby now:** walk through the new door past the mirror. No button needed.
+- **Realistic props:** wooden crates and pallets, cardboard boxes, rusty metal drums and shelves.
+- **Your glove is back** and bends smoothly, and **your hands don't stick to the floor** anymore.
 
-New in v0.8: moving fingers and the 0-and-1 loading animation. New in v0.7: hats and moderators.
+New in v0.9: monster mode. New in v0.8: the 0-and-1 loading animation. New in v0.7: hats and moderators.
 
 ## The Worm
 
 He's fat, black and slimy, and he wiggles across the floor. He hears your hands when you slap them down. If he gets to you, he rears up, opens his whole mouth and goes for your stomach. Then you get to watch what's left.
 
-He lives in the **Big Map**: push the BIG MAP button in the lobby. The lobby is always safe.
+He lives deep in the **big map**: walk through the door past the mirror in the lobby. The lobby is always safe: he can't come in.
 
 ## Monster mode
 
-In the Big Map, push the **BE THE MONSTER** button next to where you start. You turn into a black, slimy creature with the worm's head and super long arms (you reach further, so you're faster too). Grab another player's arm or head with grip and yank to rip it off, or grab both sides of their body and pull them apart to rip them in half. Everybody sees it. Losing your head or getting ripped in half kills you, and you come back at the start a few seconds later. Push the button again to stop being the monster.
+Walk through the door past the mirror and push the **BE THE MONSTER** button just inside. You turn into a black, slimy creature with the worm's head and super long arms (you reach further, so you're faster too). Grab another player's arm or head with grip and yank to rip it off, or grab both sides of their body and pull them apart to rip them in half. Everybody sees it. Losing your head or getting ripped in half kills you, and you come back in the lobby a few seconds later. Push the button again to stop being the monster.
 
 ## Sandbox mode
 
@@ -37,7 +37,8 @@ Push the right red button in the lobby. You're a giant on a big white floor, and
 | ![Another player in the lobby, with their name](images/screenshot_room.png) | ![The loading room: your model bursts into 0s and 1s](images/screenshot_loading.png) |
 | ![The worm](images/screenshot_worm.png) | ![The mirror](images/screenshot_mirror.png) |
 | ![The computer](images/screenshot_computer.png) | ![The little guy](images/screenshot_littleguy.png) |
-| ![Be the monster](images/screenshot_monster.png) | ![The Big Map](images/screenshot_bigmap.png) |
+| ![Be the monster](images/screenshot_monster.png) | ![The big map: crates on pallets](images/screenshot_bigmap.png) |
+| ![The door from the lobby into the big map](images/screenshot_door.png) | ![Shelves and rusty drums](images/screenshot_props.png) |
 | ![Loading: 0s and 1s build your model](images/screenshot_digits.png) | ![Your fingers bend with the buttons](images/screenshot_fingers.png) |
 
 ## How to install (Quest 2, 3, 3S, Pro)
@@ -52,7 +53,7 @@ Push the right red button in the lobby. You're a giant on a big white floor, and
 
 - **Move:** push and swing with your arms
 - **Turn:** push the right stick left or right
-- **Be the monster (Big Map):** push BE THE MONSTER, then grab an arm or head and yank, or grab both sides of a body and pull apart
+- **Be the monster:** push BE THE MONSTER (just through the door past the mirror), then grab an arm or head and yank, or grab both sides of a body and pull apart
 - **Fingers:** trigger bends your pointer finger, grip curls your other fingers, A/B/X/Y fold your thumb down
 - **Hats:** touch a hat on the stand by the mirror to wear it, touch it again to take it off
 - **Red buttons:** push them down with your hand to go somewhere else
